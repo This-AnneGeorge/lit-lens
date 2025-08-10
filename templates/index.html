@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lit Lens — Analyze Text</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Lit Lens</h1>
+      <p class="subtitle">Paste a paragraph or poem — get mood, genre & suggested authors/works.</p>
+    </header>
+
+    {% if error %}
+      <div class="notice error">{{ error }}</div>
+    {% endif %}
+
+    <main>
+      <form action="/analyze" method="post" id="analyzeForm">
+        <label for="user_text" class="sr-only">Text to analyze</label>
+        <textarea id="user_text" name="user_text" placeholder="Paste your text here..." required></textarea>
+
+        <div class="controls">
+          <button type="submit" class="btn primary">Analyze</button>
+          <button type="button" class="btn" id="clearBtn">Clear</button>
+        </div>
+      </form>
+    </main>
+
+    <footer>
+      <small>Made with ❤️ — Lit Lens</small>
+    </footer>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+{
+    "fantasy": {
+        "authors": [
+            "J.R.R. Tolkien",
+            "George R.R. Martin",
+            "C.S. Lewis",
+            "J.K. Rowling",
+            "Ursula K. Le Guin"
+        ],
+        "works": [
+            "The Lord of the Rings",
+            "A Song of Ice and Fire",
+            "The Chronicles of Narnia",
+            "Harry Potter Series",
+            "Earthsea Cycle"
+        ]
+    },
+    "mystery": {
+        "authors": [
+            "Agatha Christie",
+            "Arthur Conan Doyle",
+            "Gillian Flynn"
+        ],
+        "works": [
+            "Murder on the Orient Express",
+            "Sherlock Holmes",
+            "Gone Girl"
+        ]
+    },
+    "romance": {
+        "authors": [
+            "Jane Austen",
+            "Nicholas Sparks",
+            "Julia Quinn"
+        ],
+        "works": [
+            "Pride and Prejudice",
+            "The Notebook",
+            "Bridgerton Series"
+        ]
+    },
+    "science fiction": {
+        "authors": [
+            "Isaac Asimov",
+            "Philip K. Dick",
+            "Arthur C. Clarke"
+        ],
+        "works": [
+            "Foundation",
+            "Do Androids Dream of Electric Sheep?",
+            "2001: A Space Odyssey"
+        ]
+    }
+}

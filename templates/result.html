@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lit Lens - Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Analysis Results</h1>
+        
+        <div class="result-section">
+            <p><strong>Mood:</strong> {{ mood }}</p>
+            <p><strong>Genre:</strong> {{ genre }}</p>
+        </div>
+
+        <div class="result-section">
+            <h2>Suggested Authors:</h2>
+            {% if authors %}
+                <ul>
+                {% for author in authors %}
+                    <li>{{ author }}</li>
+                {% endfor %}
+                </ul>
+            {% else %}
+                <p>No author suggestions available for this genre.</p>
+            {% endif %}
+        </div>
+
+        <div class="result-section">
+            <h2>Suggested Works:</h2>
+            {% if works %}
+                <ul>
+                {% for work in works %}
+                    <li>{{ work }}</li>
+                {% endfor %}
+                </ul>
+            {% else %}
+                <p>No work suggestions available for this genre.</p>
+            {% endif %}
+        </div>
+
+        <a href="{{ url_for('index') }}" class="back-btn">Analyze Another Text</a>
+    </div>
+</body>
+</html>
